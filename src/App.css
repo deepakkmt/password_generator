@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+*{
+    margin: 0;
+    padding: 0; 
+
+}
+body{
+    background: url("towfiqu-barbhuiya-FnA5pAzqhMM-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: 'Arial', sans-serif;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.input-text {
+    height: 40px;
+    width: 300px;
+}
+.btn{
+     height: 40px;
+
+    margin-left: 25px;
+}
+.input-range{
+    margin: 15px;
+}
+.input-checkbox{
+    margin-left: 15px;
+}
+.input{
+    padding: 10px;
+}
+.second{
+   
+  box-shadow: 5px 5px 10px gray ;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: white;
+  padding: 20px;
+   position: relative;
+  overflow: hidden;
+}
+
+
+.second h1{
+    padding: 30px;
+}
+.third input{
+     margin-top: 15px;
+  margin-bottom: 15px;
+    background-color: rgb(83, 79, 79);
+}
+.third button{
+    margin: 15px;
+
+}
+.third ,.fourth,.five,.six{
+     margin-top: 15px;
+  margin-bottom: 15px;
+
+}
